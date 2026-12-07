@@ -1,0 +1,17 @@
+C:\Users\admin\Downloads\game\bin\Debug\net11.0\game.exe
+C:\Users\admin\Downloads\game\bin\Debug\net11.0\game.deps.json
+C:\Users\admin\Downloads\game\bin\Debug\net11.0\game.runtimeconfig.json
+C:\Users\admin\Downloads\game\bin\Debug\net11.0\game.runtimeconfig.dev.json
+C:\Users\admin\Downloads\game\bin\Debug\net11.0\game.dll
+C:\Users\admin\Downloads\game\bin\Debug\net11.0\game.pdb
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\game.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\game.AssemblyInfo.cs
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\game.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\game.sourcelink.json
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\game.dll
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\refint\game.dll
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\game.pdb
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\game.genruntimeconfig.cache
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\ref\game.dll
+C:\Users\admin\Downloads\game\obj\Debug\net11.0\game.csproj.Up2Date
